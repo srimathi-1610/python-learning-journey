@@ -89,7 +89,6 @@ while True:
 
     elif choice == "4":
         delete_task()
-
     elif choice == "5":
         print("Thank you for using Student Task Manager!")
         break

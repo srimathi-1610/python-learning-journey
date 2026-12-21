@@ -1,0 +1,92 @@
+Day 11 - Tuples in Python
+
+1. Creating a Tuple
+
+numbers = (10, 20, 30, 40, 50)
+print(numbers)
+
+2. Accessing Elements
+
+print("First element:", numbers[0])
+print("Last element:", numbers[-1])
+
+3. Tuple Slicing
+
+print(numbers[1:4])
+print(numbers[:3])
+print(numbers[2:])
+
+4. Tuple Length
+
+print("Length:", len(numbers))
+
+5. Counting Elements
+
+values = (10, 20, 10, 30, 10, 40)
+
+print("Count of 10:", values.count(10))
+
+6. Finding Index
+
+print("Index of 30:", values.index(30))
+
+7. Tuple Immutability
+
+Tuple elements cannot be directly changed.
+
+student = ("Ravi", 18, "IT")
+
+student[1] = 20  # This causes a TypeError.
+
+8. Tuple Packing
+
+student_details = "Ravi", 18, "IT"
+
+print(student_details)
+
+9. Tuple Unpacking
+
+name, age, department = student_details
+
+print("Name:", name)
+print("Age:", age)
+print("Department:", department)
+
+10. Single Element Tuple
+
+single_value = (10,)
+
+print(type(single_value))
+
+11. Converting List into Tuple
+
+numbers_list = [1, 2, 3, 4]
+
+numbers_tuple = tuple(numbers_list)
+
+print(numbers_tuple)
+
+12. Converting Tuple into List
+
+new_list = list(numbers_tuple)
+
+print(new_list)
+
+13. Looping Through a Tuple
+
+for num in numbers:
+print(num)
+
+14. Checking an Element
+
+if 30 in numbers:
+print("30 is present")
+
+15. Combining Tuples
+
+tuple1 = (1, 2, 3)
+tuple2 = (4, 5, 6)
+
+combined = tuple1 + tuple2
+
+print("Combined tuple:", combined)

@@ -1,0 +1,95 @@
+Topic 13 - Sets and Frozensets in Python
+
+1. Creating a Set
+
+numbers = {10, 20, 30, 40}
+print(numbers)
+
+2. Sets Automatically Remove Duplicates
+
+values = {1, 2, 2, 3, 3, 4}
+print(values)
+
+3. Creating an Empty Set
+
+empty_set = set()
+print(type(empty_set))
+
+4. Adding Elements
+
+numbers.add(50)
+print(numbers)
+
+5. Adding Multiple Elements
+
+numbers.update([60, 70, 80])
+print(numbers)
+
+6. Removing Elements
+
+numbers.remove(20)
+print(numbers)
+
+numbers.discard(100)  # No error if element is absent
+print(numbers)
+
+7. Removing an Arbitrary Element
+
+numbers.pop()
+print(numbers)
+
+8. Checking Element Existence
+
+if 30 in numbers:
+print("30 is present")
+
+9. Union
+
+set1 = {1, 2, 3}
+set2 = {3, 4, 5}
+
+print("Union:", set1 | set2)
+
+10. Intersection
+
+print("Intersection:", set1 & set2)
+
+11. Difference
+
+print("Difference:", set1 - set2)
+
+12. Symmetric Difference
+
+print("Symmetric Difference:", set1 ^ set2)
+
+13. Subset and Superset
+
+a = {1, 2}
+b = {1, 2, 3, 4}
+
+print("Subset:", a.issubset(b))
+print("Superset:", b.issuperset(a))
+
+14. Frozenset
+
+frozen = frozenset([10, 20, 30, 40])
+print(frozen)
+
+frozen.add(50)  # Error: frozensets are immutable
+
+15. Removing Duplicates from a List
+
+values = [1, 2, 2, 3, 3, 4]
+
+unique_values = list(set(values))
+
+print("Unique values:", unique_values)
+
+16. Finding Common Elements
+
+list1 = [1, 2, 3, 4]
+list2 = [3, 4, 5, 6]
+
+common = set(list1) & set(list2)
+
+print("Common elements:", common)

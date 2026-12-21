@@ -1,0 +1,94 @@
+Day 06 - Functions in Python
+
+1. Defining and Calling a Function
+
+def greet():
+print("Hello! Welcome to Python.")
+
+greet()
+
+2. Function with Parameters
+
+def greet_user(name):
+print("Hello", name)
+
+greet_user("Srimathi")
+
+3. Function with Multiple Parameters
+
+def add(a, b):
+print("Sum:", a + b)
+
+add(10, 20)
+
+4. Return Statement
+
+def multiply(a, b):
+return a * b
+
+result = multiply(5, 4)
+print("Product:", result)
+
+5. Default Arguments
+
+def welcome(name="Student"):
+print("Welcome", name)
+
+welcome()
+welcome("Srimathi")
+
+6. Keyword Arguments
+
+def student_details(name, age):
+print("Name:", name)
+print("Age:", age)
+
+student_details(age=18, name="Srimathi")
+
+7. Function to Check Even or Odd
+
+def check_even_odd(number):
+if number % 2 == 0:
+return "Even"
+else:
+return "Odd"
+
+print(check_even_odd(10))
+print(check_even_odd(7))
+
+8. Function to Find the Largest Number
+
+def find_largest(a, b, c):
+if a >= b and a >= c:
+return a
+elif b >= a and b >= c:
+return b
+else:
+return c
+
+print("Largest:", find_largest(10, 25, 15))
+
+9. Function to Calculate Factorial
+
+def factorial(number):
+result = 1
+
+for i in range(1, number + 1):
+    result *= i
+
+return result
+
+print("Factorial:", factorial(5))
+
+10. Function to Count Vowels
+
+def count_vowels(text):
+count = 0
+
+for char in text.lower():
+    if char in "aeiou":
+        count += 1
+
+return count
+
+print("Vowels:", count_vowels("Python Programming"))

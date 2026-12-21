@@ -1,0 +1,61 @@
+Day 04 - Conditional Statements
+
+1. if statement
+
+age = 18
+
+if age >= 18:
+print("Eligible to vote")
+
+2. if-else statement
+
+number = 7
+
+if number % 2 == 0:
+print("Even number")
+else:
+print("Odd number")
+
+3. if-elif-else statement
+
+mark = 85
+
+if mark >= 90:
+print("Grade A")
+elif mark >= 75:
+print("Grade B")
+elif mark >= 50:
+print("Grade C")
+else:
+print("Fail")
+
+4. Nested if statement
+
+age = 20
+has_id = True
+
+if age >= 18:
+if has_id:
+print("Entry allowed")
+else:
+print("ID required")
+else:
+print("Entry not allowed")
+
+5. Logical operators
+
+temperature = 28
+
+if temperature >= 20 and temperature <= 35:
+print("Temperature is in the normal range")
+
+6. User input with conditions
+
+number = int(input("Enter a number: "))
+
+if number > 0:
+print("Positive number")
+elif number < 0:
+print("Negative number")
+else:
+print("Zero")

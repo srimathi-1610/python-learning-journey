@@ -1,0 +1,101 @@
+Day 09 - Searching and Sorting Algorithms
+
+1. Linear Search
+
+Checks each element one by one.
+
+numbers = [10, 25, 30, 45, 50]
+target = 30
+
+found = False
+
+for i in range(len(numbers)):
+if numbers[i] == target:
+print("Element found at index:", i)
+found = True
+break
+
+if not found:
+print("Element not found")
+
+2. Binary Search
+
+Works only on a sorted list.
+
+numbers = [10, 20, 30, 40, 50, 60]
+target = 40
+
+low = 0
+high = len(numbers) - 1
+found = False
+
+while low <= high:
+mid = (low + high) // 2
+
+if numbers[mid] == target:
+    print("Element found at index:", mid)
+    found = True
+    break
+
+elif numbers[mid] < target:
+    low = mid + 1
+
+else:
+    high = mid - 1
+
+if not found:
+print("Element not found")
+
+3. Bubble Sort
+
+Repeatedly compares adjacent elements.
+
+numbers = [5, 2, 8, 1, 3]
+
+for i in range(len(numbers)):
+for j in range(0, len(numbers) - i - 1):
+if numbers[j] > numbers[j + 1]:
+numbers[j], numbers[j + 1] = numbers[j + 1], numbers[j]
+
+print("Bubble Sort:", numbers)
+
+4. Selection Sort
+
+Finds the smallest element and places it
+
+in its correct position.
+
+numbers = [64, 25, 12, 22, 11]
+
+for i in range(len(numbers)):
+min_index = i
+
+for j in range(i + 1, len(numbers)):
+    if numbers[j] < numbers[min_index]:
+        min_index = j
+
+numbers[i], numbers[min_index] = numbers[min_index], numbers[i]
+
+print("Selection Sort:", numbers)
+
+5. Sorting in Descending Order
+
+numbers = [10, 40, 20, 50, 30]
+
+numbers.sort(reverse=True)
+
+print("Descending order:", numbers)
+
+6. Searching Using a Function
+
+def linear_search(numbers, target):
+for i in range(len(numbers)):
+if numbers[i] == target:
+return i
+
+return -1
+
+values = [12, 24, 36, 48]
+result = linear_search(values, 36)
+
+print("Search result:", result)

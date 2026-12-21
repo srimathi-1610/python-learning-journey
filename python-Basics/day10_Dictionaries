@@ -1,0 +1,109 @@
+Day 10 - Dictionaries in Python
+
+1. Creating a Dictionary
+
+student = {
+"name": "Ravi",
+"age": 18,
+"mark": 85
+}
+
+print(student)
+
+2. Accessing Values
+
+print("Name:", student["name"])
+print("Age:", student.get("age"))
+
+3. Adding New Elements
+
+student["department"] = "IT"
+print(student)
+
+4. Updating Values
+
+student["mark"] = 90
+print(student)
+
+5. Removing Elements
+
+student.pop("age")
+print(student)
+
+del student["department"]
+print(student)
+
+6. Dictionary Methods
+
+student = {"name": "Ravi", "mark": 85}
+
+print(student.keys())
+print(student.values())
+print(student.items())
+
+7. Looping Through a Dictionary
+
+for key, value in student.items():
+print(key, ":", value)
+
+8. Checking Whether a Key Exists
+
+if "name" in student:
+print("Name exists")
+
+9. Counting Frequency Using a Dictionary
+
+numbers = [1, 2, 2, 3, 3, 3, 4]
+frequency = {}
+
+for num in numbers:
+if num in frequency:
+frequency[num] += 1
+else:
+frequency[num] = 1
+
+print("Frequency:", frequency)
+
+10. Finding the Student with Highest Marks
+
+marks = {
+"Ravi": 78,
+"Kumar": 95,
+"Arun": 88,
+"Priya": 92
+}
+
+topper = ""
+highest_mark = -1
+
+for name, mark in marks.items():
+if mark > highest_mark:
+highest_mark = mark
+topper = name
+
+print("Topper:", topper)
+print("Highest mark:", highest_mark)
+
+11. Calculating Average Marks
+
+total = 0
+
+for mark in marks.values():
+total += mark
+
+average = total / len(marks)
+
+print("Average:", average)
+
+12. Increasing Employee Salary by 10%
+
+employees = {
+"Arun": 20000,
+"Ravi": 25000,
+"Priya": 30000
+}
+
+for name in employees:
+employees[name] += employees[name] * 0.10
+
+print("Updated salaries:", employees)

@@ -1,0 +1,42 @@
+# Topic 14: Set Problem Solving
+
+# 1. Remove duplicates from a list
+numbers = [10, 20, 10, 30, 20, 40]
+unique_numbers = list(set(numbers))
+
+print("Unique numbers:", unique_numbers)
+
+
+# 2. Find common elements in two lists
+list1 = [10, 20, 30, 40]
+list2 = [30, 40, 50, 60]
+
+common = set(list1) & set(list2)
+
+print("Common elements:", common)
+
+
+# 3. Find elements present only in the first list
+only_first = set(list1) - set(list2)
+
+print("Only in first list:", only_first)
+
+
+# 4. Find all unique elements from both lists
+all_elements = set(list1) | set(list2)
+
+print("All unique elements:", all_elements)
+
+
+# 5. Check whether one set is a subset of another
+small_set = {10, 20}
+large_set = {10, 20, 30, 40}
+
+print("Is subset:", small_set.issubset(large_set))
+
+
+# 6. Check whether two sets have no common elements
+set_a = {1, 2, 3}
+set_b = {4, 5, 6}
+
+print("Are disjoint:", set_a.isdisjoint(set_b))

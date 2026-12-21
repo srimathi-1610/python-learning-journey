@@ -1,0 +1,108 @@
+Day 08 - List Problem Solving
+
+1. Find the Largest Element
+
+numbers = [10, 45, 23, 67, 34]
+largest = numbers[0]
+
+for num in numbers:
+if num > largest:
+largest = num
+
+print("Largest:", largest)
+
+2. Find the Smallest Element
+
+smallest = numbers[0]
+
+for num in numbers:
+if num < smallest:
+smallest = num
+
+print("Smallest:", smallest)
+
+3. Find the Second Largest Element
+
+unique_numbers = list(set(numbers))
+unique_numbers.sort()
+
+if len(unique_numbers) >= 2:
+print("Second largest:", unique_numbers[-2])
+
+4. Calculate the Sum of List Elements
+
+total = 0
+
+for num in numbers:
+total += num
+
+print("Sum:", total)
+
+5. Count Even and Odd Numbers
+
+even_count = 0
+odd_count = 0
+
+for num in numbers:
+if num % 2 == 0:
+even_count += 1
+else:
+odd_count += 1
+
+print("Even count:", even_count)
+print("Odd count:", odd_count)
+
+6. Find the Frequency of Each Element
+
+values = [1, 2, 2, 3, 3, 3, 4]
+frequency = {}
+
+for num in values:
+if num in frequency:
+frequency[num] += 1
+else:
+frequency[num] = 1
+
+print("Frequency:", frequency)
+
+7. Remove Duplicates
+
+values = [1, 2, 2, 3, 3, 4]
+unique_values = []
+
+for num in values:
+if num not in unique_values:
+unique_values.append(num)
+
+print("Without duplicates:", unique_values)
+
+8. Find Common Elements in Two Lists
+
+list1 = [1, 2, 3, 4]
+list2 = [3, 4, 5, 6]
+
+common = []
+
+for num in list1:
+if num in list2:
+common.append(num)
+
+print("Common elements:", common)
+
+9. Reverse a List Without reverse()
+
+values = [10, 20, 30, 40]
+reversed_list = []
+
+for i in range(len(values) - 1, -1, -1):
+reversed_list.append(values[i])
+
+print("Reversed list:", reversed_list)
+
+10. Find the Average
+
+numbers = [10, 20, 30, 40, 50]
+
+average = sum(numbers) / len(numbers)
+
+print("Average:", average)
